@@ -146,30 +146,100 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Fase | Jumlah entri | Kesalahan AI dikoreksi (kode entri) | Pilar CT yang tercakup |
 |---|---|---|---|
-| PTS | `<isi>` | `<isi: misalnya J02, J03, J05>` | `<isi: anjuran 3 pilar atau lebih>` |
-| PAS | `<isi>` | `<isi>` | `<isi>` |
+| PTS | 5 | J01, J03, J04 | Pattern Recognition, Evaluation, Algorithm Design |
+| PAS | - | - | - |
 
 ### Fase PTS
 
-Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan seterusnya) dan lanjutkan nomornya di fase PAS.
+#### J01 · Menyusun draf awal data lapangan Jalur A
 
-#### J01 · `<isi: judul singkat>`
+**Tanggal:** 16 Desember 2026, minggu PTS−4
 
-**Tanggal:** `<isi>`, minggu `<isi: misalnya PTS−4>`
-
-**Tujuan:** `<isi: apa yang ingin kamu dapatkan dan untuk file mana>`
+**Tujuan:** Menyusun kerangka isian Jalur A (3 narasumber, 5 pertanyaan kejadian nyata, 1 kutipan langsung, dan temuan awal) untuk file `docs/01-data-lapangan.md`.
 
 **Prompt:**
 
-> (tool AI: `<isi>`) `<isi: salin persis>`
+> (tool AI: Gemini) Buka file docs/01-data-lapangan.md di panel Explorer (di dalam folder docs/). Susun isi data lapangan untuk kasus Fotocopy & Print (3 narasumber dengan masing-masing 5 pertanyaan kejadian nyata dan 1 kutipan langsung, bagian "Sumber dan izin", serta 3 temuan awal dengan kode buktinya—dan tanpa data pribadi nyata seperti nama lengkap, nomor HP, atau alamat).
 
-**Ringkasan jawaban AI:** `<isi: maksimal 5 kalimat>`
+**Ringkasan jawaban AI:** AI memberikan langkah membuka file di Explorer, aturan privasi dan larangan mengarang data, serta draf struktur bagian 5 pada `docs/01-data-lapangan.md` untuk Jalur A dengan bagian 5.3B Transaksi dihapus.
 
-**Penilaian saya:** `<isi: benar / salah / kurang>`
+**Penilaian saya:** kurang
 
-**Koreksi & alasan:** `<isi: jawaban yang benar, bukti pemeriksaan, dan file atau commit tempat koreksi dipakai>`
+**Koreksi & alasan:** Draf awal menyertakan placeholder `(ganti dengan ...)` pada jawaban ringkas dan kutipan langsung karena AI tidak memiliki akses ke kejadian nyata di lapangan. Saya mengisi jawaban ringkas dan kutipan langsung berdasarkan fakta kejadian nyata `N1`, `N2`, dan `N3` serta merapikan isiannya di file `docs/01-data-lapangan.md`.
 
-**Pilar CT:** `<isi: Decomposition / Pattern Recognition / Abstraction / Algorithm Design / Evaluation>`
+**Pilar CT:** Pattern Recognition
+
+#### J02 · Memastikan bagian mana di 01-data-lapangan.md yang wajib diisi
+
+**Tanggal:** 16 Desember 2026, minggu PTS−4
+
+**Tujuan:** Memastikan bagian mana saja di `docs/01-data-lapangan.md` yang perlu diubah dan diisi agar sesuai ketentuan penilaian.
+
+**Prompt:**
+
+> (tool AI: Gemini) baik, tolong kasih tau saya bagian mana yang perlu saya rubah di codingan 01-data-lapangan
+
+**Ringkasan jawaban AI:** AI menjelaskan bahwa perubahan difokuskan pada bagian `5. Isianmu` (`5.1`, `5.2`, `5.3A`, `5.4`), menghapus `5.3B Transaksi`, serta memastikan tidak ada tanda placeholder maupun data pribadi.
+
+**Penilaian saya:** benar
+
+**Koreksi & alasan:** Penjelasan sesuai dengan struktur template `docs/01-data-lapangan.md` bagian 1, 2.3, 4, dan 5, dan dipakai sebagai acuan saat mengisi `docs/01-data-lapangan.md`.
+
+**Pilar CT:** Evaluation
+
+#### J03 · Memeriksa aturan perbedaan jawaban antar narasumber N1, N2, dan N3
+
+**Tanggal:** 16 Desember 2026, minggu PTS−4
+
+**Tujuan:** Memastikan apakah jawaban antar narasumber (`N1`, `N2`, `N3`) boleh disamakan saat melengkapi `docs/01-data-lapangan.md`.
+
+**Prompt:**
+
+> (tool AI: Gemini) APAKAH BOLEH SAMA JAWABANANYA
+
+**Ringkasan jawaban AI:** AI menjawab bahwa jawaban antar narasumber tidak boleh disamakan karena harus berasal dari 3 orang berbeda, data yang disamakan/dikarang tidak dihitung, dan sudut pandang pemilik, operator, serta pelanggan tetap berbeda.
+
+**Penilaian saya:** kurang
+
+**Koreksi & alasan:** Penjelasan larangan menyamakan jawaban sudah tepat, tetapi draf awal sebelumnya sempat memberi contoh temuan awal yang sama persis (`N1, N2, N3`) untuk beberapa baris. Saya memeriksa ulang isian `N1`, `N2`, dan `N3` di `docs/01-data-lapangan.md` agar masing-masing memuat kejadian dan kutipan langsung yang berbeda sesuai peran dan buktinya.
+
+**Pilar CT:** Evaluation
+
+#### J04 · Menentukan langkah lanjutan setelah mengisi N1, N2, dan N3
+
+**Tanggal:** 16 Desember 2026, minggu PTS−4
+
+**Tujuan:** Mengetahui urutan langkah setelah data `N1`, `N2`, dan `N3` diisi sebelum melakukan *commit* dan *push* ke GitHub.
+
+**Prompt:**
+
+> (tool AI: Gemini) sesudah saya isi n1 n2 n3 apa langkah selanjutnya?
+
+**Ringkasan jawaban AI:** AI mengurutkan langkah menghapus bagian `5.3B Transaksi`, mengisi `5.4 Temuan awal`, memeriksa tidak ada data pribadi, mengisi `docs/prompt-journal.md`, lalu *commit* dan *push* lewat Source Control VS Code.
+
+**Penilaian saya:** kurang
+
+**Koreksi & alasan:** Urutan langkah kerja dan *commit/push* sudah benar, tetapi poin penghapusan `5.3B Transaksi` berulang pada draf yang sudah tidak memuat blok `5.3B` tersebut. Bukti pemeriksaannya terlihat langsung pada isi `docs/01-data-lapangan.md` yang sudah tidak memiliki bagian `5.3B Transaksi`, dan alurnya dipakai untuk menyelesaikan `docs/01-data-lapangan.md` serta `docs/prompt-journal.md`.
+
+**Pilar CT:** Algorithm Design
+
+#### J05 · Memeriksa kualitas isian final 01-data-lapangan.md sebelum commit
+
+**Tanggal:** 16 Desember 2026, minggu PTS−4
+
+**Tujuan:** Mengecek kelengkapan dan ketepatan isi `docs/01-data-lapangan.md` sebelum disimpan dan di-*commit*.
+
+**Prompt:**
+
+> (tool AI: Gemini) ini isi codingannya, gk ada 5.3b
+
+**Ringkasan jawaban AI:** AI menilai Jalur A sudah lengkap, bagian `5.3B` tidak ada, dan tidak ada data pribadi, lalu menyoroti kutipan `N2` yang menyalin ulang jawaban no. 1, typo/ejaan, serta konsistensi tanggal antara `5.2` dan jawaban `N1`/`N3`.
+
+**Penilaian saya:** benar
+
+**Koreksi & alasan:** Temuan AI mengenai duplikasi kutipan `N2`, typo seperti `fotocopoy` dan `asaat`, serta perbedaan keterangan waktu `minggu PTS−4` dengan tanggal `4` dan `5 desember 2026` sesuai dengan isi teks `docs/01-data-lapangan.md` yang diperiksa, dan dipakai untuk memperbaiki file `docs/01-data-lapangan.md` sebelum *commit*.
+
+**Pilar CT:** Evaluation
 
 ### Fase PAS
 

@@ -139,102 +139,75 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+A (narasumber)
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+Data diperoleh melalui wawancara dan pengamatan langsung di tempat usaha fotocopy & print pada minggu PTS−4, dengan izin lisan dari masing-masing narasumber (`Izin: ya (lisan)`) setelah dijelaskan bahwa data dipakai untuk tugas kuliah dan ditampilkan di repository publik tanpa identitas pribadi.
 
-### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+### 5.3A Narasumber
 
 #### N1
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | Pemilik / pengelola usaha |
+| Hubungan dengan kasus | Mengelola operasional harian usaha fotocopy & print, pengaturan kerja operator, serta stok bahan cetak |
+| Cara dan lama | Tatap muka, 15 menit |
+| Izin | ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Kapan terakhir terjadi antrean panjang di depan meja layanan, dan pesanan apa saja yang sedang dikerjakan saat itu? | antrean dari mulai jam 18.00 wib sampai jam 20.45 & Print dokumen dan foto dan belanja alat tulis |
+| 2 | Dalam seminggu terakhir, berapa kali pesanan cetak atau fotokopi molor dari perkiraan waktu yang sempat disebut ke pelanggan? | Keterlambatan Pesanan tidak sering, bisa terlambat kalau stok bahan bakunya tiba tiba habis & penyebabnya stok habis dan mesin eror atau rusak dan pesanan pelanggan lain numpuk |
+| 3 | Kapan terakhir kali stok kertas atau tinta/toner menipis mendadak saat pesanan sedang berjalan? | Stok menipis tidak pada tanggal 5 desember 2026, & dampaknya pelanggan kecewa yang sudah datang ke toko |
+| 4 | Bagaimana urutan pengerjaan pesanan ketika ada pelanggan fotokopi lembaran dan pesanan cetak/edit/jilid masuk bersamaan? | langkah nyata yang dilakukan yaitu kami tetap menyambut secara bersamaan semua, melihat yang dan tetap kami duluan yang pertama datang, misalkan yang pertama datang itu lama proses pengerjaan, kami izin dulu kepelanggannya supaya bisa menunggu dulu dan kami langsung layanin pelanggan berikutnya. |
+| 5 | Kapan terakhir terjadi kesalahan cetak, salah jumlah salinan, atau file pesanan yang perlu dicek ulang sebelum dicetak? | terjadi kesalahan Fotocopy dokumen, yang seharusnya kertas yang dipakai F4, malah yang digunakan ukuran A4, Jadi hasil dokumennya kepotong semua & cara mengatasinya saat itu: kami selalu mengedepankan kepuasan pelanggan, jadi tetap harus diganti tau di copy ulang |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "kadang ada pesanan molor kalau stok kertas tiba‑tiba habis atau mesin error. Kalau lagi numpuk pesanan pelanggan juga suka telat"
 
 #### N2
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Operator / penjaga toko |
+| Hubungan dengan kasus | Menjalankan mesin fotokopi/printer, menerima file/dokumen pelanggan, dan melayani antrean di kasir/meja |
+| Cara dan lama | Tatap muka, 12 menit |
+| Izin | ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Pada jam berapa saja di hari kerja terakhir antrean pelanggan paling sering menumpuk? | jam antrean dari jam 8 pagi buka toko sampai jam 10  dan kembali lagi antrean di jam 6 sore sampai jam 9 malam sampai tutup & kondisi antrean: pelanggan pada menunggu |
+| 2 | Pesanan jenis apa yang paling sering membuat antrean di belakangnya ikut menunggu lebih lama kemarin/minggu lalu? | layanan Cetak foto & alasan waktu prosesnya lamanya karna harus di edit dulu fotonya  |
+| 3 | Kapan terakhir ada pelanggan yang menanyakan status atau waktu selesai pesanannya karena belum beres? | kejadiannya ada beberapa minggu lalu, pesannya fotocopy buku cetak & respons saat itu, tetap kami duluann permohonan maaf dan dikasih tau alasannya kenapa bisa telat, kadang telatnya karna waktu tidak memadai dan banyak pesanan lain |
+| 4 | Bagaimana catatan pesanan titipan atau pesanan yang ditinggal dikumpulkan saat operator sedang sibuk melayani? | Penanda pesanan klo ditinggalkan, saya pakai notes atau kertas yang sudah saya potong kecil kecil buat nulis titipan Pelanggan tersebut |
+| 5 | Kapan terakhir kali kehabisan atau perlu mengganti kertas/tinta di tengah antrean? | kejadianya waktu malam hari, toner di mesin fotocopy kehabisan & dampaknya pelanggan pada kecewa |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "jam antrean dari jam 8 pagi buka toko sampai jam 10 dan kembali lagi antrean di jam 6 sore sampai jam 9 malam sampai tutup & kondisi antrean: pelanggan pada menunggu"
 
 #### N3
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Pelanggan tetap |
+| Hubungan dengan kasus | Sering menggunakan jasa fotocopy dan cetak dokumen sehingga mengalami langsung antrean dan pengambilan pesanan |
+| Cara dan lama | Tatap muka, 10 menit |
+| Izin | ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Kapan terakhir kali Anda datang untuk fotokopi atau cetak dan harus menunggu antrean sebelum dilayani? | waktu kejadian di malam senin & lama menunggu pelanggan lain sudah duluan antrian |
+| 2 | Pada kunjungan terakhir ketika pesanan perlu ditunggu atau ditinggal, bagaimana kejelasan perkiraan waktu selesainya? | pesanan saya pas waktu saya tunggu, mereka kasih tau alasan apa penyebab lama nunggu|
+| 3 | Pernahkah Anda datang kembali untuk mengambil pesanan tetapi ternyata belum selesai atau belum dikerjakan? Ceritakan kejadiannya. | pernah terjadi waktu di asaat ramai & yang terjadi saat itu, mereka langsung bergegas membuatnya tau mencetaknya|
+| 4 | Jenis layanan apa yang paling sering Anda minta saat datang ke tempat fotocopy & print dalam sebulan terakhir? | jenis layanan yaitu ngeprint dokumen, bisa 5 kali dalam seminggu |
+| 5 | Kapan terakhir kali Anda harus menunggu lebih lama karena ada pesanan lain yang sedang berjalan? | tanggal 5 desember kemarin pesanan pelanggan lain banyak jadi agak menunggu |
 
-Kutipan langsung: "`<isi>`"
-
-### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
-
-Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
-
-| Kode | `<kolom 1>` | `<kolom 2>` | `<kolom 3>` | `<kolom 4>` | `<kolom 5>` |
-|---|---|---|---|---|---|
-| T01 | | | | | |
-| T02 | | | | | |
-| T03 | | | | | |
-| T04 | | | | | |
-| T05 | | | | | |
-| T06 | | | | | |
-| T07 | | | | | |
-| T08 | | | | | |
-| T09 | | | | | |
-| T10 | | | | | |
-| T11 | | | | | |
-| T12 | | | | | |
-| T13 | | | | | |
-| T14 | | | | | |
-| T15 | | | | | |
-| T16 | | | | | |
-| T17 | | | | | |
-| T18 | | | | | |
-| T19 | | | | | |
-| T20 | | | | | |
+Kutipan langsung: "Waktu itu malam Senin, saya datang dan harus nunggu karena pelanggan lain sudah duluan antre"
 
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | Penumpukan antrean pada jam sibuk berkaitan dengan masuknya pesanan yang membutuhkan waktu pengerjaan lebih lama/berbeda alurnya saat pelanggan lain menunggu. | N1, N2, N3 |
+| TA2 | Ketidakpastian estimasi waktu selesai memicu pelanggan menunggu lebih lama atau menanyakan kembali status pesanannya. | N1, N2, N3 |
+| TA3 | Kesiapan bahan cetak (kertas/tinta) dan pencatatan pesanan memengaruhi kelancaran proses saat jam ramai. | N1, N2 |
